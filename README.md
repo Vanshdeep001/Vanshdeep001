@@ -1,104 +1,37 @@
-<!-- =============== HEADER =============== -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Vanshdeep001/Vanshdeep001/main/assets/header.svg" width="100%" alt="Vansh Deep Srivastava"/>
-</div>
+<p align="center">
+  <img src="assets/cover.svg" width="100%" alt="Comic cover. Vansh Deep Srivastava: full stack, cloud and real-time systems. A blank-headed engineer's skull pops open and maths flies out."/>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://linkedin.com/in/vanshdeep-srivastav-aa6749310"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/vanshdeep__"><img src="assets/btn-leetcode.svg" width="32%" alt="LeetCode"/></a>
+  <a href="mailto:VANSHDEEP.13494@stu.upes.ac.in"><img src="assets/btn-email.svg" width="32%" alt="Email me"/></a>
+</p>
 
-<!-- =============== ABOUT =============== -->
-### `// about`
+<p align="center">
+  <img src="assets/origin.svg" width="100%" alt="Origin story in four panels: made in Lucknow, India. B.Tech CSE at UPES, 2024 to 2028. Full stack dev intern at Samyukt. Goal: secure, scalable, impactful."/>
+</p>
 
-```python
-class VanshDeep:
-    def __init__(self):
-        self.name        = "Vansh Deep Srivastava"
-        self.role        = "Full Stack Developer"
-        self.education   = "B.Tech CSE @ UPES (2024-2028)"
-        self.location    = "Lucknow, India"
-        self.focus       = ["Scalable Systems", "Cloud", "Real-Time Apps"]
-        self.current     = "Full Stack Dev Intern @ Samyukt"
+<p align="center">
+  <a href="https://github.com/Vanshdeep001/Causify"><img src="assets/causify.svg" width="100%" alt="Causify: live cursors, WebRTC voice, a synced whiteboard, and an AI that finds the root cause in 4 steps. React, Spring Boot, WebSockets."/></a>
+</p>
 
-    def stack(self):
-        return {
-            "languages": ["C++", "Python", "Java", "JavaScript"],
-            "web":       ["React", "Next.js", "Node", "Express"],
-            "cloud":     ["AWS", "Docker", "Kubernetes", "Terraform"],
-            "realtime":  ["WebSockets", "WebRTC", "Kafka"]
-        }
+<p align="center">
+  <a href="https://github.com/Vanshdeep001/AlgoBench"><img src="assets/algobench.svg" width="100%" alt="AlgoBench: runs your code on a self-hosted Judge0, then steps through it to show where the logic failed. React, Node, Redis, MongoDB."/></a>
+</p>
 
-    def motto(self):
-        return "Build secure, scalable, impactful solutions"
-```
+<p align="center">
+  <img src="assets/coreconcepts.svg" width="100%" alt="CoreConceptsStudio: animated DBMS, OS and networks lessons with an adaptive AI interview mode. React, Node, Express, AI."/>
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/skull.svg" width="100%" alt="Tech stack. Cloud: AWS, Docker, Kubernetes, Terraform. Frontend: React, Next.js, Tailwind. Backend: Node, Express, Socket.IO, Kafka. Data: Postgres, MongoDB, Redis. Languages: C++, Python, Java, JavaScript, TypeScript. Tools: Git, Linux, Grafana."/>
+</p>
 
-<!-- =============== STACK =============== -->
-### `// stack`
+<p align="center">
+  <img src="assets/skyline.svg" width="100%" alt="A city skyline drawn from the past year of GitHub contributions. Each building is a week."/>
+</p>
 
-<table>
-  <tr>
-    <td><code>&nbsp;languages&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java&theme=dark" height="42" alt="languages"/></td>
-  </tr>
-  <tr>
-    <td><code>&nbsp;frontend&nbsp;&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="42" alt="frontend"/></td>
-  </tr>
-  <tr>
-    <td><code>&nbsp;backend&nbsp;&nbsp;&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,socketio&theme=dark" height="42" alt="backend"/></td>
-  </tr>
-  <tr>
-    <td><code>&nbsp;data&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" height="42" alt="data"/></td>
-  </tr>
-  <tr>
-    <td><code>&nbsp;cloud&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform&theme=dark" height="42" alt="cloud"/></td>
-  </tr>
-  <tr>
-    <td><code>&nbsp;tools&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code></td>
-    <td><img src="https://skillicons.dev/icons?i=git,linux,grafana&theme=dark" height="42" alt="tools"/></td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- =============== BUILDING =============== -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Vanshdeep001/Vanshdeep001/main/assets/building.svg" width="100%" alt="Projects"/>
-</div>
-
-<br/>
-
-<!-- =============== LEETCODE =============== -->
-### `// leetcode`
-
-<div align="center">
-  <img width="80%" src="https://leetcard.jacoblin.cool/vanshdeep__?theme=dark&font=Poppins&ext=heatmap&animation=true&border=0" alt="LeetCode stats"/>
-</div>
-
-<br/>
-
-<!-- =============== SIGNAL =============== -->
-### `// signal`
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vanshdeep001&theme=github_dark" alt="profile summary"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vanshdeep001&theme=github_dark" alt="stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vanshdeep001&theme=github_dark" alt="languages"/>
-
-</div>
-
-<br/>
-
-<!-- =============== REACH =============== -->
-### `// reach`
-
-[**LinkedIn**](https://linkedin.com/in/vanshdeep-srivastav-aa6749310) &nbsp;·&nbsp;
-[**LeetCode**](https://leetcode.com/u/vanshdeep__) &nbsp;·&nbsp;
-[**Email**](mailto:VANSHDEEP.13494@stu.upes.ac.in)
-
-<sub>systems before sleep.</sub>
+<p align="center">
+  <img src="assets/end.svg" width="100%" alt="6:12 AM. All tests green. Systems before sleep."/>
+</p>
